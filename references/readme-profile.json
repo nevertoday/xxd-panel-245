@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 245｜Memory in White Space: keeps only the most recognisable outline and relationships in a photo and redraws them as a quiet, slightly naive folk-modern illustration — rounded simplified forms, flattened perspective, a loose hand-drawn single line with pauses and corrections, powdery gouache, crayon grain and uneven risograph-like colour in a small palette of cream, deep teal, misty blue, butter yellow, plant green and soft coral, a tiny off-centre subject in a wide field of warm paper and a few light handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-245 or asks for quiet folk-modern, gouache storybook or memory-like minimal illustration from a photo.",
-  "short_description": "记忆留白：把照片收成一页安静的记忆，圆润简化、断续手绘线、粉质水粉、四周大片白纸",
+  "short_description": "哑光粉彩色块·水粉干刷·童书画片：把照片收成一页安静的记忆，圆润简化、断续手绘线、粉质水粉、四周大片白纸",
   "zh-CN": {
-    "name": "记忆留白",
+    "name": "哑光粉彩色块·水粉干刷·童书画片",
+    "old_name": "记忆留白",
+    "open": "像合上相册以后，凭记忆默画出来的小画，笔触带着粉感，边角再写一行手写英文。",
+    "points": [
+      {
+        "title": "空纸撑出桌子底下",
+        "text": "两只豚鼠挤在纸的下头，面前的胡萝卜丝画得密密实实。上头却留出大半张空纸，角落写着英文「桌子底下」。头顶空这么多，两个小家伙更显小了，像躲在底下偷吃。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "棕母鸡长出绿肉垂",
+        "text": "棕母鸡那张，原本嘴下红色的肉垂被改成了亮绿色，头顶着大红鸡冠，侧面还配了颗圆黄眼珠。红绿硬凑在鸡脸上，写实的母鸡当场破功，变成了一只笨拙的小彩鸡。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "写上「选择性记忆重构」，只挑一两样轮廓来画，拿手写短词补背景就行。挪到雨天等车也能这么用，画一把黄伞和一双雨靴，角落写上「late bus」，场面就交代清了。",
+    "trick_prompt": "现代民艺插画，做选择性记忆重构，提炼核心轮廓并简化背景；米白纸底配松弛手绘单线、哑光水粉干刷与柔和有限色盘，角落加一行手写短语。",
+    "when": "背景杂乱、但有清晰瞬间的日常照：递出的汤勺、窗台上的猫、街角的一棵树。",
     "tagline": "把照片收成一页安静的记忆：圆润简化的小主体，四周是大片白纸。",
     "look": "只留下照片里最有识别性的轮廓和关系，画成安静、略带稚拙的现代民艺插画：形体圆润简化，透视放平，线条是松弛的手绘单线，留着停顿和修正。上色用粉质水粉、蜡笔颗粒和一点 Risograph 式的不均匀，颜色收成奶油白、深青绿、雾蓝、黄油黄、植物绿、淡珊瑚这样的有限几种。主体很小，可以偏心、被裁切或悬在空白里，四周是大片暖色纸面。旁边可以有几句轻盈的手记式文字，语种不限。",
     "traits": ["选择性记忆", "民艺现代", "圆润简化", "断续手绘线", "粉质水粉", "大量白纸"],
