@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 245｜Memory in White Space: keeps only the most recognisable outline and relationships in a photo and redraws them as a quiet, slightly naive folk-modern illustration — rounded simplified forms, flattened perspective, a loose hand-drawn single line with pauses and corrections, powdery gouache, crayon grain and uneven risograph-like colour in a small palette of cream, deep teal, misty blue, butter yellow, plant green and soft coral, a tiny off-centre subject in a wide field of warm paper and a few light handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-245 or asks for quiet folk-modern, gouache storybook or memory-like minimal illustration from a photo.",
+  "skill_description": "XXD Panel 245｜Matte Pastel Blocks · Dry-Brush Gouache · Picture-Book Art: keeps only the most recognisable outline and relationships in a photo and redraws them as a quiet, slightly naive folk-modern illustration — rounded simplified forms, flattened perspective, a loose hand-drawn single line with pauses and corrections, powdery gouache, crayon grain and uneven risograph-like colour in a small palette of cream, deep teal, misty blue, butter yellow, plant green and soft coral, a tiny off-centre subject in a wide field of warm paper and a few light handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-245 or asks for quiet folk-modern, gouache storybook or memory-like minimal illustration from a photo. Formerly Memory in White Space.",
   "short_description": "哑光粉彩色块·水粉干刷·童书画片：把照片收成一页安静的记忆，圆润简化、断续手绘线、粉质水粉、四周大片白纸",
   "zh-CN": {
     "name": "哑光粉彩色块·水粉干刷·童书画片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Memory in White Space",
+    "name": "Matte Pastel Blocks · Dry-Brush Gouache · Picture-Book Art",
+    "old_name": "Memory in White Space",
+    "open": "It feels like a little picture drawn from memory after closing an album: powdery brushstrokes, with a handwritten English phrase tucked into a corner.",
+    "points": [
+      {
+        "title": "Blank paper makes room beneath the table",
+        "text": "Two guinea pigs huddle down at the bottom of the paper, with a dense little pile of carrot shreds in front of them. Most of the page above is left blank, with “under the table” handwritten in the corner. All that empty space overhead makes the two little creatures look smaller, as if they're hiding underneath to sneak a snack.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A brown hen gets green wattles",
+        "text": "In the brown hen image, the wattles that were red in the original photo turn bright green, below a big red comb and one round yellow eye. Those clashing red and green patches break the realistic look, turning the hen into a wonky little storybook chicken.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Use “selective memory reconstruction”: draw just one or two defining outlines, then suggest the setting with a short handwritten phrase. The same idea works for a rainy bus-stop scene: draw a yellow umbrella and a pair of rain boots, and add “late bus” in the corner to set the scene.",
+    "trick_prompt": "Modern folk illustration, selective memory reconstruction, distil the key outlines and simplify the background; warm ivory paper, loose hand-drawn monoline, matte dry-brush gouache, a soft limited colour palette, and one line of handwritten text in the corner.",
+    "when": "Everyday photos with a clear moment but a busy background: a spoonful of soup being held out, a cat on a windowsill, or a tree on a street corner.",
     "tagline": "Turns your photo into a quiet page of memory: a small, rounded, simplified subject in a wide field of paper.",
     "look": "Only the most recognisable outline and relationships in the photo remain, redrawn as a quiet, slightly naive folk-modern illustration: rounded simplified forms, flattened perspective and a loose hand-drawn single line that keeps its pauses and corrections. Colour goes on as powdery gouache with crayon grain and a little risograph-like unevenness, in a few chosen colours such as cream, deep teal, misty blue, butter yellow, plant green and soft coral. The subject is small and may sit off-centre, be cropped or float in the empty space, surrounded by a wide field of warm paper. A few light, handwritten-style words in any language can sit beside it.",
     "traits": ["Selective memory", "Folk-modern", "Rounded simplification", "Broken hand line", "Powdery gouache", "Lots of white paper"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "記憶の余白",
-    "tagline": "写真を静かな記憶の一ページにします。丸く簡略化した小さな主役のまわりに、広い白い紙。",
+    "name": "マットなパステル色面・ガッシュのドライブラシ・絵本の挿絵",
+    "old_name": "記憶の余白",
+    "open": "アルバムを閉じたあと、記憶をたどって描いたような小さな絵です。粉っぽい筆あとが残り、隅には手書きの英語がひとこと添えられています。",
+    "points": [
+      {
+        "title": "余白がつくるテーブルの下",
+        "text": "2匹のモルモットが紙の下のほうに寄り添い、目の前には細切りのにんじんがぎっしり描かれています。上には紙の大半を占める余白があり、隅には英語で「under the table」と書かれています。頭上にこれだけ空間があると、2匹がいっそう小さく見えて、テーブルの下でこっそり食べているようです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "茶色いニワトリに緑の肉垂",
+        "text": "茶色いニワトリの絵では、もともと赤かった肉垂が鮮やかな緑に変わり、頭には大きな赤いとさか、横には丸い黄色の目が描かれています。赤と緑が顔の上で強引に並ぶと、写実的なニワトリらしさが一気に崩れて、ちょっと不器用な小さな色つきニワトリになります。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "「選択的記憶再構成」と書き、輪郭を1つか2つだけ選んで描きます。背景は手書きの短い言葉で補えば十分です。雨の日にバスを待つ場面にも使えます。黄色い傘と1足の長靴を描き、隅に「late bus」と書けば、状況が伝わります。",
+    "trick_prompt": "現代民芸風のイラスト。選択的記憶再構成を行い、核となる輪郭を抽出して背景を簡略化する。生成り色の紙を背景に、ゆったりした手描きの単線、マットなガッシュのドライブラシ、柔らかく色数を絞った配色。隅に手書きの短いフレーズを1行加える。",
+    "when": "背景は雑然としていても、はっきりした瞬間が写っている日常の写真に向いています。差し出されたスープのスプーン、窓辺の猫、街角の木1本などです。",
+    "tagline": "写真を静かな記憶の1ページに変えます。丸みのある形に簡略化した小さなモチーフを、広い白い紙の上に描きます。",
     "look": "写真でいちばん印象的な輪郭と関係だけを残し、静かで少し素朴なモダン民藝風のイラストに描き直します。形は丸く簡略化し、遠近は平らにして、線はゆるい手描きの一本線で、ためらいや描き直しも残します。色は粉っぽいガッシュにクレヨンの粒子、リソグラフのようなむらを少し加え、生成り、深いティール、霧のような青、バターイエロー、草の緑、淡いコーラルといった限られた色にまとめます。主役は小さく、中心からずれても、切れても、余白に浮いてもかまいません。まわりは温かみのある広い紙面です。言語を問わない軽やかな手書き風の言葉を添えることもできます。",
-    "traits": ["選び取った記憶", "モダン民藝", "丸い簡略化", "途切れる手描き線", "粉っぽいガッシュ", "たっぷりの白い紙"],
+    "traits": ["選択的記憶", "民芸モダン", "丸みのある簡略化", "途切れがちな手描きの線", "粉っぽいガッシュ", "たっぷりの白い紙"],
     "good": [
       "記憶に残る一つの主役：小さな家、一本の木、犬、椅子",
       "旅や暮らしの中で残しておきたい瞬間：窓辺のお茶、海辺の小屋、干した洗濯物",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "기억의 여백",
-    "tagline": "사진을 조용한 기억 한 페이지로 바꿉니다. 둥글게 단순화한 작은 주인공 둘레로 넓은 흰 종이.",
+    "name": "무광 파스텔 색면 · 과슈 드라이 브러시 · 동화책 삽화",
+    "old_name": "기억의 여백",
+    "open": "앨범을 덮은 뒤 기억을 더듬어 그린 작은 그림 같아요. 붓자국엔 가루 느낌이 남고, 한쪽 구석엔 손글씨 영어가 적혀 있어요.",
+    "points": [
+      {
+        "title": "빈 종이가 만든 탁자 밑",
+        "text": "기니피그 두 마리가 종이 아래쪽에 바짝 모여 있고, 앞에는 채 썬 당근이 빼곡하게 그려져 있어요. 위쪽은 종이 대부분이 비어 있고, 구석에는 영어로 'under the table'이라고 적혀 있어요. 그림 위쪽에 빈 공간이 넓어서 두 녀석이 더 작아 보여요. 탁자 밑에 숨어 몰래 먹는 것 같아요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "초록색 고기수염이 난 갈색 암탉",
+        "text": "갈색 암탉 그림에서는 원래 부리 아래에 있던 빨간 살이 밝은 초록색으로 바뀌었어요. 머리에는 새빨간 볏이 있고, 옆쪽에는 동그란 노란 눈 하나가 그려져 있어요. 닭 얼굴에 빨강과 초록이 억지로 붙으니 사실적인 암탉의 인상이 단숨에 깨져요. 서툴게 색칠한 작은 닭으로 변했어요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "'선택적 기억 재구성'이라고 적고, 한두 가지 윤곽만 골라 그린 다음, 짧은 손글씨를 더해 배경을 보완하면 돼요. 비 오는 날 버스를 기다리는 장면에도 써볼 수 있어요. 노란 우산 하나와 장화 한 켤레를 그리고, 구석에 'late bus'라고 적으면 장면이 또렷해져요.",
+    "trick_prompt": "현대 민예풍 일러스트, 선택적 기억 재구성, 핵심 윤곽을 뽑아 배경 단순화; 우윳빛 종이 바탕, 느슨한 손그림 단선, 무광 과슈 드라이 브러시와 부드럽고 제한된 색상 팔레트, 구석에 손글씨 짧은 문구 한 줄.",
+    "when": "배경은 복잡하지만 또렷한 순간이 담긴 일상 사진: 국물을 떠서 건네는 숟가락, 창턱 위 고양이, 길모퉁이 나무 한 그루.",
+    "tagline": "사진을 조용한 기억의 한 페이지로 담아내요. 둥글고 단순하게 그린 작은 형태 둘레에 넓은 흰 종이가 놓여 있어요.",
     "look": "사진에서 가장 알아보기 쉬운 윤곽과 관계만 남겨, 조용하고 조금 서툰 현대 민예풍 일러스트로 다시 그립니다. 형태는 둥글게 단순화하고 원근은 평평하게 펴며, 선은 머뭇거림과 고친 흔적이 남은 느슨한 손그림 외곽선입니다. 색은 가루 같은 과슈에 크레용 입자와 리소그래프 같은 얼룩을 조금 더해, 크림색, 짙은 청록, 안개 낀 파랑, 버터 노랑, 풀빛 초록, 연한 코랄처럼 몇 가지로만 씁니다. 주인공은 작게, 중심에서 벗어나거나 잘리거나 여백에 떠 있어도 되고, 둘레는 따뜻한 종이 면이 넓게 펼쳐집니다. 옆에 언어 제한 없는 가벼운 손글씨 느낌의 문장을 몇 줄 둘 수 있습니다.",
-    "traits": ["골라낸 기억", "현대 민예", "둥근 단순화", "끊기는 손그림 선", "가루 같은 과슈", "넓은 흰 종이"],
+    "traits": ["선택적 기억", "현대 민예풍", "둥글고 단순한 형태", "끊긴 손그림 선", "가루 느낌이 나는 과슈", "넓은 흰 종이"],
     "good": [
       "기억에 남을 주인공 하나: 작은 집, 나무 한 그루, 강아지, 의자",
       "여행이나 일상에서 남기고 싶은 순간: 창가의 차 한 잔, 바닷가 오두막, 널어 둔 빨래",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "فراغ الذاكرة",
-    "tagline": "يحوّل صورتك إلى صفحة هادئة من الذاكرة: عنصر صغير مستدير مبسّط وسط مساحة واسعة من الورق.",
+    "name": "كتل باستيلية مطفأة · غواش بفرشاة شبه جافة · رسم كتاب أطفال",
+    "old_name": "فراغ الذاكرة",
+    "open": "كأنها رسمة صغيرة رُسمت من الذاكرة بعد إغلاق ألبوم الصور؛ تمنح ضربات الفرشاة الرسمة ملمساً بودرياً، وفي الزاوية سطر إنجليزي بخط اليد.",
+    "points": [
+      {
+        "title": "الورق الفارغ يصنع ما تحت الطاولة",
+        "text": "في رسمة خنزيري غينيا، يتزاحم الاثنان أسفل الورقة، وأمامهما كومة كثيفة من عيدان الجزر. يترك الرسم معظم الورقة فارغاً في الأعلى، وفي الزاوية كُتبت عبارة «under the table». هذا الفراغ الكبير فوق رأسيهما يجعلهما يبدوان أصغر، كأنهما يختبئان تحت الطاولة ليتناولا الطعام خلسةً.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "دجاجة بنية بلحمية خضراء",
+        "text": "في صورة الدجاجة البنية، تحولت اللحمية الحمراء تحت منقارها إلى لحمية خضراء زاهية، وعلى رأسها عُرف أحمر فاقع، ولها عين مستديرة صفراء. اجتماع الأحمر والأخضر على وجهها يبدد واقعية الدجاجة فوراً، ويجعلها تبدو كأنها دجاجة ملونة صغيرة وخرقاء.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "استخدم «إعادة بناء الذاكرة الانتقائية»، وارسم الخطوط الخارجية لشيء أو شيئين فقط، ثم أضف كلمات قصيرة بخط اليد لتملأ الخلفية. تنفع الفكرة أيضاً لمشهد انتظار الحافلة في يوم ممطر: ارسم مظلة صفراء وحذاء مطر، واكتب في الزاوية «late bus»، فيتضح المشهد.",
+    "trick_prompt": "رسم توضيحي من الفنون الشعبية المعاصرة، مع إعادة بناء الذاكرة الانتقائية، واستخلاص الخطوط الخارجية الأساسية وتبسيط الخلفية؛ ورق بلون كريمي فاتح، وخطوط يدوية أحادية بسيطة ومرنة، وغواش بفرشاة شبه جافة بملمس مطفأ، ولوحة ألوان محدودة وناعمة، وسطر قصير بخط اليد في الزاوية.",
+    "when": "للصور اليومية ذات الخلفية المزدحمة واللحظة الواضحة: ملعقة حساء ممدودة إلى شخص، أو قطة على حافة نافذة، أو شجرة عند ناصية شارع.",
+    "tagline": "يحوّل الصورة إلى صفحة هادئة من الذكريات: عنصر صغير مستدير ومبسّط، تحيط به مساحة واسعة من الورق.",
     "look": "لا يبقى من الصورة إلا أوضح خطوطها الخارجية وعلاقاتها، وتُرسم من جديد بأسلوب شعبي حديث هادئ فيه شيء من السذاجة: أشكال مستديرة مبسّطة ومنظور مسطّح وخط يدوي واحد مرتخٍ يحتفظ بتوقفاته وتصحيحاته. تُطلى الألوان بغواش بودري مع حبيبات الطباشير الشمعي وشيء من عدم الانتظام كطباعة الريزوغراف، في ألوان قليلة مختارة مثل الكريمي والأزرق المخضر الداكن والأزرق الضبابي وأصفر الزبدة وأخضر النبات والمرجاني الخفيف. العنصر صغير، وقد يبتعد عن المركز أو يُقتطع أو يطفو في الفراغ، وحوله مساحة واسعة من ورق دافئ اللون. يمكن أن ترافقه كلمات قليلة خفيفة بخط يشبه خط اليد وبأي لغة.",
-    "traits": ["ذاكرة انتقائية", "شعبي حديث", "تبسيط مستدير", "خط يدوي متقطع", "غواش بودري", "ورق أبيض واسع"],
+    "traits": ["ذاكرة انتقائية", "طابع شعبي حديث", "تبسيط مستدير", "خطوط يدوية متقطعة", "غواش بملمس بودري", "مساحة واسعة من الورق"],
     "good": [
       "عنصر واحد يستحق التذكّر: بيت صغير، شجرة، كلب، كرسي",
       "لحظات من السفر أو الحياة اليومية تريد حفظها: شاي قرب نافذة، كوخ على الشاطئ، غسيل منشور",

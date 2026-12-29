@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 245｜Memory in White Space
+# XXD Panel 245｜Matte Pastel Blocks · Dry-Brush Gouache · Picture-Book Art
 
 **Turns your photo into a quiet page of memory: a small, rounded, simplified subject in a wide field of paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It feels like a little picture drawn from memory after closing an album: powdery brushstrokes, with a handwritten English phrase tucked into a corner.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Blank paper makes room beneath the table"><br><strong>Blank paper makes room beneath the table</strong><br>Two guinea pigs huddle down at the bottom of the paper, with a dense little pile of carrot shreds in front of them. Most of the page above is left blank, with “under the table” handwritten in the corner. All that empty space overhead makes the two little creatures look smaller, as if they're hiding underneath to sneak a snack.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A brown hen gets green wattles"><br><strong>A brown hen gets green wattles</strong><br>In the brown hen image, the wattles that were red in the original photo turn bright green, below a big red comb and one round yellow eye. Those clashing red and green patches break the realistic look, turning the hen into a wonky little storybook chicken.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Use “selective memory reconstruction”: draw just one or two defining outlines, then suggest the setting with a short handwritten phrase. The same idea works for a rainy bus-stop scene: draw a yellow umbrella and a pair of rain boots, and add “late bus” in the corner to set the scene.
+
+Copy this line:
+
+> Modern folk illustration, selective memory reconstruction, distil the key outlines and simplify the background; warm ivory paper, loose hand-drawn monoline, matte dry-brush gouache, a soft limited colour palette, and one line of handwritten text in the corner.
+
+**When to use it:** Everyday photos with a clear moment but a busy background: a spoonful of soup being held out, a cat on a windowsill, or a tree on a street corner.
+
+**Formerly:** Memory in White Space<br>**Keywords:** Selective memory · Folk-modern · Rounded simplification · Broken hand line · Powdery gouache · Lots of white paper
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 245 prompt.
 
-- **What it looks like:** Only the most recognisable outline and relationships in the photo remain, redrawn as a quiet, slightly naive folk-modern illustration: rounded simplified forms, flattened perspective and a loose hand-drawn single line that keeps its pauses and corrections. Colour goes on as powdery gouache with crayon grain and a little risograph-like unevenness, in a few chosen colours such as cream, deep teal, misty blue, butter yellow, plant green and soft coral. The subject is small and may sit off-centre, be cropped or float in the empty space, surrounded by a wide field of warm paper. A few light, handwritten-style words in any language can sit beside it.
-- **Keywords:** Selective memory · Folk-modern · Rounded simplification · Broken hand line · Powdery gouache · Lots of white paper
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
